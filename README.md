@@ -4,6 +4,8 @@ A self-built home lab where I deployed [Wazuh](https://wazuh.com/) (open-source 
 
 The goal: hands-on experience operating a SIEM - ingesting logs, writing detections, and investigating alerts - not just installing a tool.
 
+
+
 ## Architecture
 
 ![Architecture](architecture.png)
